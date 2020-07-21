@@ -1,1 +1,39 @@
-Under Construction 
+USERS
+Column_name | Type | Constraints 
+--- | --- | --- |
+id | integer | not null, primary key
+email | string | not null, unique, indexed
+first_name | string	
+last_name | string	
+password_digest | string | not null
+session_token | string | not null, unique, indexed
+created_at | datetime | not null
+updated_at | datetime |not null
+
+PORTFOLIO
+Column_name | Type | Constraints
+--- | --- | --- |
+id |integer | not null, primary key
+user_id | integer | Foreign key, indexed, not null, unique
+symbol | Integer | Not null
+num_shares | Float | Not null
+created_at | datetime | not null
+updated_at | datetime | not null
+
+STOCK DETAIL
+Column_name | Type | Constraints
+--- | --- | --- |
+id | integer | not null, primary key
+Company | String | Not null
+symbol | Integer | Not null
+created_at | datetime | not null
+updated_at | datetime | not null
+
+WATCHLIST
+Column_name | Type | Constraints
+--- | --- | --- |
+id | integer | not null, primary key
+stock_id | integer |Foreign key, indexed, not null, unique
+created_at | datetime | not null
+updated_at | datetime | not null
+
