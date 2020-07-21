@@ -3,10 +3,10 @@
 
 1.	Hosting on Heroku 
 2.	User authentication 
-        * Potential users can create a new account 
-        * Exiting users can login 
-        * Demo login feature provided to users to explore the site
-        * Features will be limited for users who are not logged in 
+        - Potential users can create a new account 
+        - Exiting users can login 
+        - Demo login feature provided to users to explore the site
+        - Features will be limited for users who are not logged in 
 3.	Dashboard and Portfolio (User must be logged in)
         * Users can view their own portfolios 
         * Users can make edit and updates to their watch list
