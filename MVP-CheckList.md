@@ -3,7 +3,7 @@
 
 1.	Hosting on Heroku 
 2.	User authentication 
-	* Potential users can create a new account 
+        * Potential users can create a new account 
         * Exiting users can login 
         * Demo login feature provided to users to explore the site
         * Features will be limited for users who are not logged in 
