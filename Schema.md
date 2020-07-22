@@ -3,9 +3,9 @@ Column_name | Type | Constraints
 --- | --- | --- |
 id | integer | not null, primary key
 email | string | not null, unique, indexed
-first_name | string	
-last_name | string
-balance | integer	
+first_name | string | not null
+last_name | string | not null
+balance | integer | not null	
 password_digest | string | not null
 session_token | string | not null, unique, indexed
 created_at | datetime | not null
