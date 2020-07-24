@@ -1,4 +1,4 @@
-USERS
+### USERS
 Column_name | Type | Constraints 
 --- | --- | --- |
 id | integer | not null, primary key
@@ -11,7 +11,7 @@ session_token | string | not null, unique, indexed
 created_at | datetime | not null
 updated_at | datetime |not null
 
-PORTFOLIO
+### PORTFOLIO
 Column_name | Type | Constraints
 --- | --- | --- |
 id |integer | not null, primary key
@@ -21,7 +21,9 @@ num_shares | Float | Not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
-STOCK DETAIL
+foreign_key: user_id 
+
+### STOCK DETAIL
 Column_name | Type | Constraints
 --- | --- | --- |
 id | integer | not null, primary key
@@ -38,3 +40,4 @@ stock_id | integer |Foreign key, indexed, not null, unique
 created_at | datetime | not null
 updated_at | datetime | not null
 
+foreign_key: stock_id
