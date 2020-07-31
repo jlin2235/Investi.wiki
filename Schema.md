@@ -16,7 +16,7 @@ Column_name | Type | Constraints
 --- | --- | --- |
 id |integer | not null, primary key
 user_id | integer | Foreign key, indexed, not null, unique
-stock_details_id | Integer | Not null
+stock_details_id | Integer | Foreign key, indexed, not null, unique
 num_shares | Float | Not null
 created_at | datetime | not null
 updated_at | datetime | not null
