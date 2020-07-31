@@ -11,7 +11,7 @@ session_token | string | not null, unique, indexed
 created_at | datetime | not null
 updated_at | datetime |not null
 
-### portfolio
+### portfolios
 Column_name | Type | Constraints
 --- | --- | --- |
 id |integer | not null, primary key
@@ -22,6 +22,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 foreign_key: user_id 
+foreign_key: stock_detail_id
 
 ### stock_details
 Column_name | Type | Constraints
@@ -32,7 +33,7 @@ symbol | Integer | Not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
-WATCHLIST
+### watchlists
 Column_name | Type | Constraints
 --- | --- | --- |
 id | integer | not null, primary key
