@@ -11,7 +11,7 @@ session_token | string | not null, unique, indexed
 created_at | datetime | not null
 updated_at | datetime |not null
 
-### PORTFOLIO
+### portfolio
 Column_name | Type | Constraints
 --- | --- | --- |
 id |integer | not null, primary key
