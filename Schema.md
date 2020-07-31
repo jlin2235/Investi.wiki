@@ -22,6 +22,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 foreign_key: user_id 
+
 foreign_key: stock_detail_id
 
 ### stock_details
