@@ -1,4 +1,4 @@
-### USERS
+### users
 Column_name | Type | Constraints 
 --- | --- | --- |
 id | integer | not null, primary key
@@ -16,14 +16,14 @@ Column_name | Type | Constraints
 --- | --- | --- |
 id |integer | not null, primary key
 user_id | integer | Foreign key, indexed, not null, unique
-symbol | Integer | Not null
+stock_details_id | Integer | Not null
 num_shares | Float | Not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
 foreign_key: user_id 
 
-### STOCK DETAIL
+### stock_details
 Column_name | Type | Constraints
 --- | --- | --- |
 id | integer | not null, primary key
