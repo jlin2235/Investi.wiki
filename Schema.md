@@ -31,6 +31,7 @@ Column_name | Type | Constraints
 id | integer | not null, primary key
 Company | String | Not null
 symbol | Integer | Not null
+price | decimal | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
